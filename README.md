@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Abdullahi Ali 👋
 
-<!--
-**abdullahiali-hydro/abdullahiali-hydro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Civil Engineering Student
 
-Here are some ideas to get you started:
+🌍 Passionate about Hydrology, Remote Sensing, GIS, and Flood Risk Assessment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🌊 Researching flood modeling in data-scarce river basins
+- 🛰 Working with SWOT satellite data
+- 🗺️ Using GIS and Remote Sensing for water resources
+- 🐍 Python for Scientific Computing
+- 📈 Interested in hydraulic modeling and machine learning
+
+## Technical Skills
+
+- Python
+- HEC-RAS
+- ArcGIS Pro
+- QGIS
+- Google Earth Engine
+- MATLAB
+- AutoCAD
+
+## Current Focus
+
+- River Bathymetry Inversion
+- SWOT River Analysis
+- Flood Hazard Mapping
+- Geospatial Data Analysis
+
+> "Using geospatial technology to solve water-resource challenges."
