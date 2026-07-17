@@ -24,9 +24,10 @@
 
 ## Current Focus
 
-- River Bathymetry Inversion
-- SWOT River Analysis
-- Flood Hazard Mapping
+- Flood Hazard Assessment
+- Hydrologic & Hydraulic Modeling
+- Satellite Hydrology (SWOT & Sentinel-1)
 - Geospatial Data Analysis
+- Scientific Computing with Python
 
 > "Using geospatial technology to solve water-resource challenges."
