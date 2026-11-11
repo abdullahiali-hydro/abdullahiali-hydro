@@ -1,33 +1,15 @@
-# Hi, I'm Abdullahi Ali 👋
+# Abdullahi Ali
+MSc Civil Engineering · Hydrological modelling in data-scarce basins
 
-🎓 MSc Civil Engineering Student
+I work on process-based hydrological modelling (SWAT+) of large,
+semi-arid, data-scarce river basins, with a focus on defensible model
+setup: DEM evaluation, choice of satellite precipitation products under
+sparse gauge networks, and HRU discretisation.
 
-🌍 Passionate about Hydrology, Remote Sensing, GIS, and Flood Risk Assessment.
+**Interests:** rainfall–runoff processes · satellite hydrology
+(precipitation, evapotranspiration; SWOT, Sentinel-1) · flood hazard
 
-## About Me
+**Tools:** SWAT+ / QSWAT+ · Python · Google Earth Engine ·
+QGIS / ArcGIS Pro · HEC-RAS · MATLAB
 
-- 🌊 Researching flood modeling in data-scarce river basins
-- 🛰 Working with SWOT satellite data
-- 🗺️ Using GIS and Remote Sensing for water resources
-- 🐍 Python for Scientific Computing
-- 📈 Interested in hydraulic modeling and machine learning
 
-## Technical Skills
-
-- Python
-- HEC-RAS
-- ArcGIS Pro
-- QGIS
-- Google Earth Engine
-- MATLAB
-- AutoCAD
-
-## Current Focus
-
-- Flood Hazard Assessment
-- Hydrologic & Hydraulic Modeling
-- Satellite Hydrology (SWOT & Sentinel-1)
-- Geospatial Data Analysis
-- Scientific Computing with Python
-
-> "Using geospatial technology to solve water-resource challenges."
