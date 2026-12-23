@@ -1,15 +1,25 @@
 # Abdullahi Ali
-MSc Civil Engineering · Hydrological modelling in data-scarce basins
 
-I work on process-based hydrological modelling (SWAT+) of large,
-semi-arid, data-scarce river basins, with a focus on defensible model
-setup: DEM evaluation, choice of satellite precipitation products under
-sparse gauge networks, and HRU discretisation.
+MSc student, Civil Engineering · Hydrological modelling in data-scarce basins
 
-**Interests:** rainfall–runoff processes · satellite hydrology
-(precipitation, evapotranspiration; SWOT, Sentinel-1) · flood hazard
+I study how rainfall becomes river flow where gauges are few. I work with the
+process-based model SWAT+, satellite data and gauge records.
 
-**Tools:** SWAT+ / QSWAT+ · Python · Google Earth Engine ·
-QGIS / ArcGIS Pro · HEC-RAS · MATLAB
+**What I do**
 
+- Build and test SWAT+ models, including reading the source code when a result
+  does not make physical sense
+- Choose and check rainfall and evapotranspiration products against gauges and
+  against each other
+- Compare terrain models, soils and land-cover maps before they go into a model
 
+**Open-source contribution**
+
+- Reported a slope-unit error in SWAT+ Editor that gives every hydrological
+  response unit the same lateral-flow setting, whatever its slope:
+  [swatplus-editor #43](https://github.com/swat-model/swatplus-editor/issues/43)
+
+**Tools:** SWAT+ / QSWAT+ · Python · Google Earth Engine · QGIS / ArcGIS Pro ·
+HEC-RAS · MATLAB
+
+**Interests:** rainfall–runoff processes
